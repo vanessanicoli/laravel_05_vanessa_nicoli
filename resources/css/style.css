@@ -1,3 +1,117 @@
-h1 {
-    color: red;
+/* COLORS */
+:root {
+    --bl: rgb(33, 37, 41);
+    --wh: rgb(232, 232, 232);
+    --or: rgb(255, 149, 0);
+}
+
+.bg-bl {
+    background-color: var(--bl);
+}
+
+.text-bl {
+    color: var(--bl);
+}
+
+.bg-wh {
+    background-color: var(--wh);
+}
+
+.text-wh {
+    color: var(--wh);
+}
+
+.bg-or {
+    background-color: var(--or);
+}
+
+.text-or {
+    color: var(--or);
+}
+
+body {
+    color: var(--wh);
+}
+
+/* NAVBAR */
+.logo {
+    width: 35px;
+}
+
+.navbar-toggler {
+    border: 3px solid var(--or);
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+.nav-link {
+    transition: 0.5s;
+}
+
+.nav-link:hover {
+    color: var(--wh);
+    transform: scale(1.2);
+}
+
+/* WRAPPER */
+.wrapper-custom {
+    background: linear-gradient(180deg, rgba(33, 37, 41, 0.7)), url('../../public/media/bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.height-custom {
+    height: 75vh;
+}
+
+/* FORM */
+
+.box-bg {
+    padding: 35px;
+    background-color: rgba(255, 149, 0, 0.7);
+    border: 3px solid var(--wh);
+    color: var(--bl);
+    font-weight: 500;
+}
+
+.btn-form {
+    width: 100px;
+    background-color: var(--bl);
+    color: var(--wh);
+    text-transform: uppercase;
+    font-size: 20px;
+    font-weight: 600;
+    border: 2px solid var(--wh);
+    transition: 0.5s;
+}
+
+.btn-form:hover {
+    transform: scale(1.1);
+    background-color: var(--wh);
+    color: var(--bl);
+    border: 2px solid var(--bl);
+}
+
+/* THANK YOU */
+
+.btn-custom {
+    width: 60%;
+    background-color: var(--or);
+    color: var(--bl);
+    text-transform: uppercase;
+    font-size: 20px;
+    font-weight: 600;
+    border: 2px solid var(--bl);
+    transition: 0.5s;
+}
+
+.btn-custom:hover {
+    transform: scale(1.1);
+    background-color: var(--wh);
+    color: var(--bl);
+    border: 2px solid var(--bl);
 }
